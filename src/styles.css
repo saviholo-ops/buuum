@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #071018;
+  --color-bg-deep: #04080e;
+  --color-surface: #121b2b;
+  --color-fg: #f3f6fb;
+  --color-muted: #a9b6c9;
+  --color-primary: #e10600;
+  --color-on-primary: #fff7f4;
+  --color-gold: #f0c14a;
+  --color-on-gold: #2a1c04;
+  --color-border: #2c3d55;
+  --font-display: "Unbounded", "Manrope", sans-serif;
+  --font-sans: "Manrope", "Segoe UI", sans-serif;
+  --radius-lg: 1.5rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html,
+  body {
+    height: 100%;
+    margin: 0;
+    background: var(--color-bg);
+    color: var(--color-fg);
+    font-family: var(--font-sans);
+  }
+
+  #root,
+  body {
+    overflow: hidden;
+  }
+}
+
+.raid-root {
+  height: 100dvh;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  background: var(--color-bg-deep);
+  user-select: none;
+  touch-action: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.raid-root canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.raid-stick {
+  width: 8.5rem;
+  height: 8.5rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--color-fg) 28%, transparent);
+  background: color-mix(in srgb, var(--color-bg) 45%, transparent);
+  backdrop-filter: blur(8px);
+  position: relative;
+  touch-action: none;
+}
+
+.raid-knob {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 3.25rem;
+  height: 3.25rem;
+  margin: -1.625rem 0 0 -1.625rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--color-fg) 88%, var(--color-primary));
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--color-bg) 55%, transparent);
+}
+
+@media (pointer: fine) {
+  .raid-stick {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .raid-root * {
+    animation: none !important;
+    transition: none !important;
+  }
+}

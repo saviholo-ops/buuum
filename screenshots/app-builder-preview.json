@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Рейд Санты",
+      "hasCanvas": true,
+      "bodyTextLen": 260,
+      "bodyTextHash": "57993aeccbf0b952e0a3b5b0cab09b89698b4fd8195255723a1edb14883bb361",
+      "bodyTextPrefix": "НОЧНОЙ ЗАХОД Рейд Санты Лети над зимним городом, сбрасывай бутыл",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Рейд Санты",
+      "hasCanvas": true,
+      "bodyTextLen": 260,
+      "bodyTextHash": "57993aeccbf0b952e0a3b5b0cab09b89698b4fd8195255723a1edb14883bb361",
+      "bodyTextPrefix": "НОЧНОЙ ЗАХОД Рейд Санты Лети над зимним городом, сбрасывай бутыл",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
